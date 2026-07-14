@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>One Year of Engineering Chaos — Jul 2025 → Jul 2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="vendor/reveal/dist/reveal.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 1 — EPIC COVER                                          -->
+    <!-- ============================================================ -->
+    <section class="cover-slide" data-transition="fade">
+      <div class="bg-wrap"><img src="assets/img/cover-datacenter.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="cover-eyebrow fragment fade-up" data-fragment-index="0">
+          <span class="pulseglow" style="width:10px;height:10px;border-radius:50%;background:var(--cyan);display:inline-block;"></span>
+          ENGINEERING RETROSPECTIVE &nbsp;·&nbsp; FY 25–26
+        </div>
+        <h1 class="cover-title fragment fade-up" data-fragment-index="1">ONE YEAR OF<br><span class="text-gradient">ENGINEERING CHAOS</span></h1>
+        <div class="cover-sub fragment fade-up" data-fragment-index="2">JULY 2025 &nbsp;→&nbsp; JULY 2026</div>
+
+        <div class="cover-stats">
+          <div class="stat-block fragment pop" data-fragment-index="3">
+            <span class="stat-num accent-cyan" data-count="245">0</span>
+            <span class="stat-label">Tickets Closed</span>
+          </div>
+          <div class="stat-block fragment pop" data-fragment-index="4">
+            <span class="stat-num accent-red" data-count="37">0</span>
+            <span class="stat-label">P1 Fire Days</span>
+          </div>
+          <div class="stat-block fragment pop" data-fragment-index="5">
+            <span class="stat-num accent-amber" data-count="13">0</span>
+            <span class="stat-label">Months Survived</span>
+          </div>
+          <div class="stat-block fragment pop" data-fragment-index="6">
+            <span class="stat-num accent-green" data-count="180" data-suffix="K+">0</span>
+            <span class="stat-label">Lines of Code</span>
+          </div>
+        </div>
+      </div>
+      <div class="cover-footer fragment fade-up" data-fragment-index="7">"Survived. Somehow."</div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 2 — MASTER SCROLL OF TRUTH (DASHBOARD)                  -->
+    <!-- ============================================================ -->
+    <section data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/dashboard-chip.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="kicker">THE MASTER SCROLL OF TRUTH</div>
+        <h2 class="section-title">One Year. One Dashboard.<br>Zero Sleep.</h2>
+
+        <div class="dash-grid">
+          <div class="glass dash-card fragment fade-up" data-fragment-index="0">
+            <div class="row-label"><span class="ico ico-cyan" style="mask-image:url('assets/icons/ticket.svg');-webkit-mask-image:url('assets/icons/ticket.svg');"></span></div>
+            <span class="stat-num accent-cyan" data-count="245">0</span>
+            <div class="stat-label">Tickets Resolved</div>
+          </div>
+          <div class="glass dash-card fragment fade-up" data-fragment-index="1">
+            <div class="row-label"><span class="ico ico-red" style="mask-image:url('assets/icons/siren.svg');-webkit-mask-image:url('assets/icons/siren.svg');"></span></div>
+            <span class="stat-num accent-red" data-count="37">0</span>
+            <div class="stat-label">P1 Days</div>
+          </div>
+          <div class="glass dash-card fragment fade-up" data-fragment-index="2">
+            <div class="row-label"><span class="ico ico-amber" style="mask-image:url('assets/icons/calendar.svg');-webkit-mask-image:url('assets/icons/calendar.svg');"></span></div>
+            <span class="stat-num accent-amber" data-count="13">0</span>
+            <div class="stat-label">Months Covered</div>
+          </div>
+          <div class="glass dash-card fragment fade-up" data-fragment-index="3">
+            <div class="row-label"><span class="ico ico-green" style="mask-image:url('assets/icons/bar-chart-3.svg');-webkit-mask-image:url('assets/icons/bar-chart-3.svg');"></span></div>
+            <span class="stat-num accent-green" data-count="13">0</span>
+            <div class="stat-label">FUP Reports · Every Month</div>
+          </div>
+        </div>
+
+        <div class="dash-domains">
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="4"><span class="ico ico-white" style="mask-image:url('assets/icons/terminal.svg');-webkit-mask-image:url('assets/icons/terminal.svg');"></span><span>PHP Migration</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="4"><span class="ico ico-white" style="mask-image:url('assets/icons/shield.svg');-webkit-mask-image:url('assets/icons/shield.svg');"></span><span>Security</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="4"><span class="ico ico-white" style="mask-image:url('assets/icons/credit-card.svg');-webkit-mask-image:url('assets/icons/credit-card.svg');"></span><span>Payments</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="4"><span class="ico ico-white" style="mask-image:url('assets/icons/hard-drive.svg');-webkit-mask-image:url('assets/icons/hard-drive.svg');"></span><span>Storage</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="5"><span class="ico ico-white" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span><span>Video Infra</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="5"><span class="ico ico-white" style="mask-image:url('assets/icons/activity.svg');-webkit-mask-image:url('assets/icons/activity.svg');"></span><span>Analytics</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="5"><span class="ico ico-white" style="mask-image:url('assets/icons/layers.svg');-webkit-mask-image:url('assets/icons/layers.svg');"></span><span>Architecture</span></div>
+          <div class="glass domain-chip fragment fade-up" data-fragment-index="5"><span class="ico ico-white" style="mask-image:url('assets/icons/database.svg');-webkit-mask-image:url('assets/icons/database.svg');"></span><span>Databases</span></div>
+        </div>
+      </div>
+      <div class="footer-strip"><b>245</b> tickets · <b>13</b> months · <b>1</b> engineering team</div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 3 — TIMELINE                                            -->
+    <!-- ============================================================ -->
+    <section data-transition="fade">
+      <div style="position:absolute;inset:0;background:#03050a;"></div>
+      <canvas id="matrix-canvas"></canvas>
+      <div class="bg-scrim scrim-light"></div>
+      <div class="vignette"></div>
+      <div class="content">
+        <div class="kicker green">THE ROADMAP OF CHAOS</div>
+        <h2 class="section-title">13 Months. One Contribution Graph<br>Nobody Asked For.</h2>
+
+        <div class="timeline-rail">
+          <div class="timeline-line"></div>
+
+          <div class="tl-node hot">
+            <div class="tl-emoji">🔥</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">62</div>
+            <div class="tl-month">JUL<br>2025</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">🤑</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">21</div>
+            <div class="tl-month">AUG<br>2025</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">💀</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">15</div>
+            <div class="tl-month">SEP<br>2025</div>
+          </div>
+          <div class="tl-node hot">
+            <div class="tl-emoji">👋</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">15</div>
+            <div class="tl-month">OCT<br>2025</div>
+          </div>
+          <div class="tl-node hot">
+            <div class="tl-emoji">🧹</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">38</div>
+            <div class="tl-month">NOV<br>2025</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">🛡️</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">24</div>
+            <div class="tl-month">DEC<br>2025</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">🔑</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">17</div>
+            <div class="tl-month">JAN<br>2026</div>
+          </div>
+          <div class="tl-node hot">
+            <div class="tl-emoji">🙄</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">17</div>
+            <div class="tl-month">FEB<br>2026</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">⚡</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">12</div>
+            <div class="tl-month">MAR<br>2026</div>
+          </div>
+          <div class="tl-node hot">
+            <div class="tl-emoji">📦</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">6</div>
+            <div class="tl-month">APR<br>2026</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">✨</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">9</div>
+            <div class="tl-month">MAY<br>2026</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">🐘</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">6</div>
+            <div class="tl-month">JUN<br>2026</div>
+          </div>
+          <div class="tl-node">
+            <div class="tl-emoji">💎</div>
+            <div class="tl-dot"></div>
+            <div class="tl-tickets">3</div>
+            <div class="tl-month">JUL<br>2026</div>
+          </div>
+        </div>
+
+        <div class="heatstrip-label">P1 fire-day heatmap · darker red = more pain</div>
+        <div class="heatstrip">
+          <div class="heat-col"><div class="heat-cell l3"></div><span class="heat-val">7</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+          <div class="heat-col"><div class="heat-cell l3"></div><span class="heat-val">7</span></div>
+          <div class="heat-col"><div class="heat-cell l3"></div><span class="heat-val">7</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+          <div class="heat-col"><div class="heat-cell l2"></div><span class="heat-val">6</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+          <div class="heat-col"><div class="heat-cell l3"></div><span class="heat-val">7</span></div>
+          <div class="heat-col"><div class="heat-cell l1"></div><span class="heat-val">3</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+          <div class="heat-col"><div class="heat-cell"></div><span class="heat-val">0</span></div>
+        </div>
+
+        <div class="pill-row mt-32">
+          <span class="pill dot">Red glow = P1 fire month</span>
+          <span class="pill">245 tickets total</span>
+          <span class="pill">37 P1 days total</span>
+        </div>
+      </div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 4 — JULY 2025                                           -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/jul25-fire.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 01 / 13</div>
+          <h2 class="month-title">JULY<span class="yr">2025</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-red" data-count="62">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="7">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">🔥 Help me!</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/bar-chart-3.svg');-webkit-mask-image:url('assets/icons/bar-chart-3.svg');"></span><span>FUP Data &amp; Bandwidth Reports</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/credit-card.svg');-webkit-mask-image:url('assets/icons/credit-card.svg');"></span><span>PayUmoney Payment Gateway</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/mail.svg');-webkit-mask-image:url('assets/icons/mail.svg');"></span><span>SES Mail Improvements</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/search.svg');-webkit-mask-image:url('assets/icons/search.svg');"></span><span>Browser / UA Detection</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/workflow.svg');-webkit-mask-image:url('assets/icons/workflow.svg');"></span><span>Attendance Queue System</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/users.svg');-webkit-mask-image:url('assets/icons/users.svg');"></span><span>Primary Contact Week</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:4deg;">
+          <img src="assets/memes/jul25-thisisfine.jpg" alt="This is fine meme">
+          <div class="meme-cap">"Production said Hello."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">62 tickets. 7 P1 days. One very tired Slack channel.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 5 — AUGUST 2025                                         -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/aug25-money.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 02 / 13</div>
+          <h2 class="month-title">AUGUST<span class="yr">2025</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="21">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days 🎉</span></div>
+          </div>
+          <div class="month-vibe">🤑 Paisa Hi Paisa</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/activity.svg');-webkit-mask-image:url('assets/icons/activity.svg');"></span><span>Learner Analytics — DAU / MAU / WAU</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/database-backup.svg');-webkit-mask-image:url('assets/icons/database-backup.svg');"></span><span>Historical Data Backfill</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/database.svg');-webkit-mask-image:url('assets/icons/database.svg');"></span><span>New Mongo Collections</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/check-circle.svg');-webkit-mask-image:url('assets/icons/check-circle.svg');"></span><span>Certificate Automation</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/download.svg');-webkit-mask-image:url('assets/icons/download.svg');"></span><span>Bunny Video Downloads</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/send.svg');-webkit-mask-image:url('assets/icons/send.svg');"></span><span>SES Demo &amp; Bounce Scripts</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:70px; bottom:150px; --tilt:-4deg;">
+          <img src="assets/memes/aug25-leocheers.jpg" alt="Leonardo cheers meme">
+          <div class="meme-cap">"When the dashboard finally makes sense."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">21 tickets. 0 P1s. Someone finally exhaled.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 6 — SEPTEMBER 2025                                      -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/sep25-night.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 03 / 13</div>
+          <h2 class="month-title">SEPTEMBER<span class="yr">2025</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="15">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">💀 Maut ko Chhu ke...</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/database.svg');-webkit-mask-image:url('assets/icons/database.svg');"></span><span>MongoDB Compact — 16 Sep, 2AM</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/rotate-ccw.svg');-webkit-mask-image:url('assets/icons/rotate-ccw.svg');"></span><span>Zoho Subscription Sync</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/shield.svg');-webkit-mask-image:url('assets/icons/shield.svg');"></span><span>Razorpay Security APIs</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/waves.svg');-webkit-mask-image:url('assets/icons/waves.svg');"></span><span>Portal Heatmaps</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/layers.svg');-webkit-mask-image:url('assets/icons/layers.svg');"></span><span>Craft Migration</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/bar-chart-3.svg');-webkit-mask-image:url('assets/icons/bar-chart-3.svg');"></span><span>FUP Data Reports</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:3deg;">
+          <img src="assets/memes/sep25-hideharold.jpg" alt="Hide the pain Harold meme">
+          <div class="meme-cap">"2AM deployment. I'm fine. Everything is fine."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">15 tickets. One database compact, precisely at 2AM.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 7 — OCTOBER 2025                                        -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/oct25-storage.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 04 / 13</div>
+          <h2 class="month-title">OCTOBER<span class="yr">2025</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="15">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-red" data-count="7">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">👋 Tata Bye Bye</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/folder-archive.svg');-webkit-mask-image:url('assets/icons/folder-archive.svg');"></span><span>Canceled Institution Archive</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/trash-2.svg');-webkit-mask-image:url('assets/icons/trash-2.svg');"></span><span>Storage Cleanup</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/mail.svg');-webkit-mask-image:url('assets/icons/mail.svg');"></span><span>Archive Mail Cron</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span><span>Videocrypt + Vimeo Kickoff</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/file-clock.svg');-webkit-mask-image:url('assets/icons/file-clock.svg');"></span><span>Assessment Migration</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/siren.svg');-webkit-mask-image:url('assets/icons/siren.svg');"></span><span>P1 Week</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:-3deg;">
+          <img src="assets/memes/oct25-onedoesnot.jpg" alt="One does not simply meme">
+          <div class="meme-cap">"One does not simply archive institutions without a P1 week."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">15 tickets. 7 P1 days. Goodbye canceled institutions.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 8 — NOVEMBER 2025                                       -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/nov25-filmreel.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 05 / 13</div>
+          <h2 class="month-title">NOVEMBER<span class="yr">2025</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-red" data-count="38">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-red" data-count="7">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">🧹 Clean Sweep</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/trash-2.svg');-webkit-mask-image:url('assets/icons/trash-2.svg');"></span><span>Deletion Pipelines</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span><span>Vimeo + Videocrypt Cleanup</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/gauge.svg');-webkit-mask-image:url('assets/icons/gauge.svg');"></span><span>Bunny Rate Limiting</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/workflow.svg');-webkit-mask-image:url('assets/icons/workflow.svg');"></span><span>Automation Rules</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/shuffle.svg');-webkit-mask-image:url('assets/icons/shuffle.svg');"></span><span>Abandoned Cart Recovery</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/recycle.svg');-webkit-mask-image:url('assets/icons/recycle.svg');"></span><span>Storage Cleanup — Round 2</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:5deg;">
+          <img src="assets/memes/nov25-batmanslap.jpg" alt="Batman slapping Robin meme">
+          <div class="meme-cap">"Storage: 'Just keep the old videos.' *SLAP* 'DELETE THEM.'"</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">38 tickets. The biggest cleanup of the entire year.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 9 — DECEMBER 2025                                       -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/dec25-hacker.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 06 / 13</div>
+          <h2 class="month-title">DECEMBER<span class="yr">2025</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="24">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">🛡️ Security Tight</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/shield.svg');-webkit-mask-image:url('assets/icons/shield.svg');"></span><span>Scrut + Astra VAPT</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/mail.svg');-webkit-mask-image:url('assets/icons/mail.svg');"></span><span>Bounce Automation</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/lock.svg');-webkit-mask-image:url('assets/icons/lock.svg');"></span><span>BCrypt Migration — Started</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span><span>Zoom Utilities</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/fingerprint.svg');-webkit-mask-image:url('assets/icons/fingerprint.svg');"></span><span>Security Hardening</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/check-circle.svg');-webkit-mask-image:url('assets/icons/check-circle.svg');"></span><span>Free-Enrollment Fixes</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:-4deg;">
+          <img src="assets/memes/dec25-distracted.jpg" alt="Distracted boyfriend meme">
+          <div class="meme-cap">"Dev eyeing the shiny feature while the VAPT report walks by."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">24 tickets. Two penetration tests. Zero survivors (bugs, not us).</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 10 — JANUARY 2026                                       -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/jan26-lock.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 07 / 13</div>
+          <h2 class="month-title">JANUARY<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="17">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">🔑 Sahi Khel Gaya</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/lock.svg');-webkit-mask-image:url('assets/icons/lock.svg');"></span><span>Central BCrypt Rollout</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/search.svg');-webkit-mask-image:url('assets/icons/search.svg');"></span><span>URL Sanity Checks</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/users.svg');-webkit-mask-image:url('assets/icons/users.svg');"></span><span>Student 2.0</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span><span>Gumlet Video Utilities</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/key.svg');-webkit-mask-image:url('assets/icons/key.svg');"></span><span>HMAC Integrity Checks</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/credit-card.svg');-webkit-mask-image:url('assets/icons/credit-card.svg');"></span><span>Invoice &amp; GST Fixes</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:4deg;">
+          <img src="assets/memes/jan26-gruplan.jpg" alt="Gru's plan meme">
+          <div class="meme-cap">"Plan: centralize bcrypt. Reality: legacy MD5 still lurking."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">17 tickets. One hashing strategy to rule them all.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 11 — FEBRUARY 2026                                      -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/feb26-videoedit.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 08 / 13</div>
+          <h2 class="month-title">FEBRUARY<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="17">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-red" data-count="6">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">🙄 Kehna Kya Chahte Ho?</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span><span>Gumlet APIs</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/message-square.svg');-webkit-mask-image:url('assets/icons/message-square.svg');"></span><span>Subtitles + Transcription</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/workflow.svg');-webkit-mask-image:url('assets/icons/workflow.svg');"></span><span>Webhook Pipelines</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/mail.svg');-webkit-mask-image:url('assets/icons/mail.svg');"></span><span>SES Private Counts</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/bar-chart-3.svg');-webkit-mask-image:url('assets/icons/bar-chart-3.svg');"></span><span>Analytics Edge Cases</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/package.svg');-webkit-mask-image:url('assets/icons/package.svg');"></span><span>Maven Migration</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:-3deg;">
+          <img src="assets/memes/feb26-spiderpoint.jpg" alt="Spiderman pointing meme">
+          <div class="meme-cap">"Product: 'One small change.' Dev: 'So, X?' Product: 'No, Y.'"</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">17 tickets. 6 P1 days. Nobody could agree on the spec.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 12 — MARCH 2026                                         -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/mar26-network.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 09 / 13</div>
+          <h2 class="month-title">MARCH<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="12">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">⚡ Waqt Badal Gaya</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/image.svg');-webkit-mask-image:url('assets/icons/image.svg');"></span><span>Image CDN + Compression</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/bell-ring.svg');-webkit-mask-image:url('assets/icons/bell-ring.svg');"></span><span>Notification Logs Backend</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/shield.svg');-webkit-mask-image:url('assets/icons/shield.svg');"></span><span>Transunion Host Security</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/lock.svg');-webkit-mask-image:url('assets/icons/lock.svg');"></span><span>Vimeo DRM Migration</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/rotate-ccw.svg');-webkit-mask-image:url('assets/icons/rotate-ccw.svg');"></span><span>Zoom SDK Retry Logic</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/smartphone.svg');-webkit-mask-image:url('assets/icons/smartphone.svg');"></span><span>App Force-Update</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:5deg;">
+          <img src="assets/memes/mar26-panikkalm.png" alt="Panik kalm panik meme">
+          <div class="meme-cap">"Storage bill high → compress everything → bill still high."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">12 tickets. Smaller images, smaller bills (allegedly).</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 13 — APRIL 2026                                         -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/apr26-storage2.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 10 / 13</div>
+          <h2 class="month-title">APRIL<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="6">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-red" data-count="7">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">📦 Ek Ka Double</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/hard-drive.svg');-webkit-mask-image:url('assets/icons/hard-drive.svg');"></span><span>Unified Storage Backend</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/lock.svg');-webkit-mask-image:url('assets/icons/lock.svg');"></span><span>DRM Migration</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/file-clock.svg');-webkit-mask-image:url('assets/icons/file-clock.svg');"></span><span>Subtitle Migration</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/folder-archive.svg');-webkit-mask-image:url('assets/icons/folder-archive.svg');"></span><span>Archive Consolidation</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/gauge.svg');-webkit-mask-image:url('assets/icons/gauge.svg');"></span><span>Storage Cost Optimization</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:-4deg;">
+          <img src="assets/memes/apr26-spidertriple.jpg" alt="Spiderman triple point meme">
+          <div class="meme-cap">"Vimeo storage. Bunny storage. Unified storage. Ek Ka Double."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">Only 6 tickets, but 7 P1 days. Small backlog, big fires.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 14 — MAY 2026                                           -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/may26-bokeh.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 11 / 13</div>
+          <h2 class="month-title">MAY<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="9">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-amber" data-count="3">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">✨ Miracle Miracle</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/zap.svg');-webkit-mask-image:url('assets/icons/zap.svg');"></span><span>Query Optimization</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/cpu.svg');-webkit-mask-image:url('assets/icons/cpu.svg');"></span><span>Concurrency Fixes</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/shuffle.svg');-webkit-mask-image:url('assets/icons/shuffle.svg');"></span><span>Enrollment Fanout</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/users.svg');-webkit-mask-image:url('assets/icons/users.svg');"></span><span>Private Support Panel</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/bug-off.svg');-webkit-mask-image:url('assets/icons/bug-off.svg');"></span><span>Firefox DRM Edge Case</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:4deg;">
+          <img src="assets/memes/may26-pikachu.jpg" alt="Surprised pikachu meme">
+          <div class="meme-cap">"When the race condition fixes itself on the first deploy."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">9 tickets. Somehow, everything just... worked.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 15 — JUNE 2026                                          -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/jun26-php.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 12 / 13</div>
+          <h2 class="month-title">JUNE<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="6">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days</span></div>
+          </div>
+          <div class="month-vibe">🐘 Shabaash Beta</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/terminal.svg');-webkit-mask-image:url('assets/icons/terminal.svg');"></span><span>PHP 8.2 → 8.4 Migration</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/wrench.svg');-webkit-mask-image:url('assets/icons/wrench.svg');"></span><span>Rector Automation</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/package.svg');-webkit-mask-image:url('assets/icons/package.svg');"></span><span>Dependency Bumps — Mongo, Stripe, JWT</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/git-branch.svg');-webkit-mask-image:url('assets/icons/git-branch.svg');"></span><span>Admission Concurrency Fixes</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/check-circle.svg');-webkit-mask-image:url('assets/icons/check-circle.svg');"></span><span>Pre-QA Verification Gates</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:-3deg;">
+          <img src="assets/memes/jun26-successkid.jpg" alt="Success kid meme">
+          <div class="meme-cap">"Migrated to PHP 8.4 with zero downtime. Shabaash beta."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">6 tickets. One entire language version jump.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 16 — JULY 2026                                          -->
+    <!-- ============================================================ -->
+    <section class="month-slide" data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/jul26-laptop.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="month-left">
+          <div class="month-index-badge">MONTH 13 / 13</div>
+          <h2 class="month-title">JULY<span class="yr">2026</span></h2>
+          <div class="month-stat-row">
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="3">0</span><span class="stat-label">Tickets</span></div>
+            <div class="stat-block"><span class="stat-num small accent-green" data-count="0">0</span><span class="stat-label">P1 Days (so far)</span></div>
+          </div>
+          <div class="month-vibe">💎 Pro-Max Developer</div>
+        </div>
+        <div class="month-right">
+          <div class="deliv-grid">
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/shield.svg');-webkit-mask-image:url('assets/icons/shield.svg');"></span><span>Production Hardening</span></div>
+            <div class="glass deliv-card"><span class="ico ico-amber" style="mask-image:url('assets/icons/key.svg');-webkit-mask-image:url('assets/icons/key.svg');"></span><span>JWT HS256</span></div>
+            <div class="glass deliv-card"><span class="ico ico-green" style="mask-image:url('assets/icons/users.svg');-webkit-mask-image:url('assets/icons/users.svg');"></span><span>Bulk Enrollment</span></div>
+            <div class="glass deliv-card"><span class="ico ico-cyan" style="mask-image:url('assets/icons/gem.svg');-webkit-mask-image:url('assets/icons/gem.svg');"></span><span>Zero-Error Tooling</span></div>
+            <div class="glass deliv-card"><span class="ico ico-red" style="mask-image:url('assets/icons/send.svg');-webkit-mask-image:url('assets/icons/send.svg');"></span><span>Reports, Mail &amp; SMS</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="meme-card" style="right:60px; bottom:150px; --tilt:3deg;">
+          <img src="assets/memes/jul26-drake.jpg" alt="Drake meme">
+          <div class="meme-cap">"Reject: buggy code. Approve: zero-error, Pro-Max code."</div>
+      </div>
+      <div class="bottom-caption"><span class="caption-strip">3 tickets. Peak developer arc, officially unlocked.</span></div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 17 — ENGINEERING IMPACT                                 -->
+    <!-- ============================================================ -->
+    <section data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/impact-earth.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="kicker amber">THE BIG PICTURE</div>
+        <h2 class="section-title">Engineering Impact</h2>
+        <p class="lede">Thirteen months. One relentless team. Here's everything it added up to.</p>
+
+        <div class="impact-grid" style="grid-template-columns:repeat(5,1fr);">
+          <div class="glass impact-card fragment fade-up" data-fragment-index="0">
+            <span class="stat-num accent-cyan" data-count="245">0</span>
+            <div class="stat-label">Tickets</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="0">
+            <span class="stat-num accent-red" data-count="37">0</span>
+            <div class="stat-label">P1 Days</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="0">
+            <span class="stat-num accent-amber" data-count="13">0</span>
+            <div class="stat-label">Months</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="1">
+            <span class="ico ico-green ico-lg pulseglow" style="mask-image:url('assets/icons/credit-card.svg');-webkit-mask-image:url('assets/icons/credit-card.svg');"></span>
+            <div class="stat-label mt-8">Payment Systems</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="1">
+            <span class="ico ico-cyan ico-lg pulseglow" style="mask-image:url('assets/icons/bar-chart-3.svg');-webkit-mask-image:url('assets/icons/bar-chart-3.svg');"></span>
+            <div class="stat-label mt-8">Analytics</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="1">
+            <span class="ico ico-amber ico-lg pulseglow" style="mask-image:url('assets/icons/hard-drive.svg');-webkit-mask-image:url('assets/icons/hard-drive.svg');"></span>
+            <div class="stat-label mt-8">Storage</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="1">
+            <span class="ico ico-red ico-lg pulseglow" style="mask-image:url('assets/icons/shield.svg');-webkit-mask-image:url('assets/icons/shield.svg');"></span>
+            <div class="stat-label mt-8">Security</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="2">
+            <span class="ico ico-green ico-lg pulseglow" style="mask-image:url('assets/icons/video.svg');-webkit-mask-image:url('assets/icons/video.svg');"></span>
+            <div class="stat-label mt-8">Video Infra</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="2">
+            <span class="ico ico-cyan ico-lg pulseglow" style="mask-image:url('assets/icons/terminal.svg');-webkit-mask-image:url('assets/icons/terminal.svg');"></span>
+            <div class="stat-label mt-8">PHP Modernization</div>
+          </div>
+          <div class="glass impact-card fragment fade-up" data-fragment-index="2">
+            <span class="ico ico-amber ico-lg pulseglow" style="mask-image:url('assets/icons/server.svg');-webkit-mask-image:url('assets/icons/server.svg');"></span>
+            <div class="stat-label mt-8">Infrastructure</div>
+          </div>
+        </div>
+
+        <div class="glass fragment fade-up" data-fragment-index="3" style="margin-top:34px; padding:26px 30px; display:flex; align-items:center; justify-content:space-between; gap:40px;">
+          <div class="flex items-center gap-16">
+            <span class="ico ico-cyan ico-xl pulseglow" style="mask-image:url('assets/icons/git-commit.svg');-webkit-mask-image:url('assets/icons/git-commit.svg');border-radius:50%;"></span>
+            <div>
+              <div class="stat-label">FUP &amp; Bandwidth Reports</div>
+              <p style="margin:2px 0 0 0; font-size:15px; color:var(--dim);">Shipped every single month. No exceptions.</p>
+            </div>
+          </div>
+          <div class="pill-row">
+            <span class="pill dot">Zero missed months</span>
+            <span class="pill">13 / 13 delivered</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-strip"><b>245</b> tickets · <b>37</b> P1 days · <b>13</b> months of shipping</div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 18 — LESSONS LEARNED                                    -->
+    <!-- ============================================================ -->
+    <section data-transition="slide">
+      <div class="bg-wrap"><img src="assets/img/lessons-desk.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <div class="content">
+        <div class="kicker red">HARD-EARNED WISDOM</div>
+        <h2 class="section-title">Lessons Learned<br>(The Hard Way)</h2>
+
+        <div class="lessons-grid">
+          <div class="glass lesson-card fragment pop" data-fragment-index="0">
+            <span class="ico ico-red" style="mask-image:url('assets/icons/alert-triangle.svg');-webkit-mask-image:url('assets/icons/alert-triangle.svg');"></span>
+            <div class="lesson-num">RULE 01</div>
+            <p>Never deploy Friday evening.</p>
+          </div>
+          <div class="glass lesson-card fragment pop" data-fragment-index="1">
+            <span class="ico ico-cyan" style="mask-image:url('assets/icons/file-clock.svg');-webkit-mask-image:url('assets/icons/file-clock.svg');"></span>
+            <div class="lesson-num">RULE 02</div>
+            <p>Logs save lives. Literally.</p>
+          </div>
+          <div class="glass lesson-card fragment pop" data-fragment-index="2">
+            <span class="ico ico-amber" style="mask-image:url('assets/icons/wand-2.svg');-webkit-mask-image:url('assets/icons/wand-2.svg');"></span>
+            <div class="lesson-num">RULE 03</div>
+            <p>Regex is black magic. Respect it.</p>
+          </div>
+          <div class="glass lesson-card fragment pop" data-fragment-index="3">
+            <span class="ico ico-green" style="mask-image:url('assets/icons/database-backup.svg');-webkit-mask-image:url('assets/icons/database-backup.svg');"></span>
+            <div class="lesson-num">RULE 04</div>
+            <p>Backups are love letters to future you.</p>
+          </div>
+          <div class="glass lesson-card fragment pop" data-fragment-index="4">
+            <span class="ico ico-cyan" style="mask-image:url('assets/icons/workflow.svg');-webkit-mask-image:url('assets/icons/workflow.svg');"></span>
+            <div class="lesson-num">RULE 05</div>
+            <p>Queue everything. Trust nothing synchronous.</p>
+          </div>
+          <div class="glass lesson-card fragment pop" data-fragment-index="5">
+            <span class="ico ico-red" style="mask-image:url('assets/icons/octagon-alert.svg');-webkit-mask-image:url('assets/icons/octagon-alert.svg');"></span>
+            <div class="lesson-num">RULE 06</div>
+            <p>Trust nobody. Especially production.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-index"></div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 19 — THANK YOU                                          -->
+    <!-- ============================================================ -->
+    <section class="thankyou-slide" data-transition="fade">
+      <div class="bg-wrap"><img src="assets/img/thankyou-rocket.jpg" alt=""></div>
+      <div class="bg-scrim scrim-heavy"></div>
+      <div class="grain"></div><div class="vignette"></div>
+      <canvas id="confetti-canvas"></canvas>
+      <div class="content">
+        <div class="kicker green">FY 25–26 · WRAP</div>
+        <h1 class="hero-title">Mission Completed 🚀</h1>
+        <div class="subtitle">245 Tickets Later...</div>
+        <p class="lede mt-24">Thirteen months. Thirty-seven fires. One production system still standing.<br>Thank you for building this with us.</p>
+      </div>
+      <div class="cover-footer" style="font-size:20px; line-height:1.5;">"The bugs were temporary.<br>The commits are forever."</div>
+      <div class="slide-index"></div>
+    </section>
+
+  </div>
+</div>
+
+<script src="vendor/reveal/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    controls: true,
+    progress: true,
+    center: false,
+    transition: 'slide',
+    backgroundTransition: 'fade',
+    width: 1920,
+    height: 1080,
+    margin: 0,
+    minScale: 0.2,
+    maxScale: 2.0,
+  });
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
