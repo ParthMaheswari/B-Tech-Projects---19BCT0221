@@ -6,7 +6,22 @@ Stripe Sessions / Netflix engineering talk — cinematic HD photography, glassmo
 animated counters, a live matrix-rain background, a GitHub-style P1 heatmap, meme cards for
 every month, and a confetti finale.
 
-## View it
+## Download the PowerPoint
+
+Prefer PowerPoint / Keynote / Google Slides? Grab
+[`One-Year-of-Engineering-Chaos.pptx`](./One-Year-of-Engineering-Chaos.pptx) — a full 19-slide
+`.pptx` mirror of the deck (cinematic backgrounds, glass cards, icons, memes, the P1 heatmap,
+and a confetti finale), generated from the same content with `python-pptx`. No browser, no
+server, just open it.
+
+To regenerate it after editing content (see "Regenerating the PPTX" below):
+
+```bash
+cd engineering-chaos-keynote
+python3 scripts/build_pptx.py
+```
+
+## View the web version
 
 The deck is 100% static (no build step). Just serve the folder and open it in a browser:
 
@@ -68,3 +83,32 @@ node scripts/screenshot.js   # writes shots/slide-01.png ... slide-19.png
 
 `node_modules/` and `shots/` are git-ignored — they're local tooling artifacts, not part of
 the deliverable.
+
+## Regenerating the PPTX
+
+The `.pptx` is built programmatically with [python-pptx](https://python-pptx.readthedocs.io/),
+mirroring the Reveal.js content/layout at 144dpi (1920×1080 px == 13.333×7.5 in widescreen):
+
+```bash
+pip install python-pptx cairosvg Pillow
+cd engineering-chaos-keynote
+python3 scripts/build_pptx.py     # writes One-Year-of-Engineering-Chaos.pptx
+```
+
+- `scripts/pptx_helpers.py` — reusable primitives: cinematic backgrounds with CSS
+  `object-fit:cover`-style cropping, gradient scrims, glassmorphism cards, tinted icon badges,
+  meme cards, animated-counter-style stat blocks, pills, and a soft-shadow helper.
+- `scripts/build_pptx.py` — builds all 19 slides using those primitives, with the exact same
+  month-by-month content as the web deck.
+- `assets/icons_png/` — every Lucide icon pre-rendered as transparent PNGs tinted in each
+  accent color (cyan/amber/green/red/white/dim), since PowerPoint can't recolor SVGs via CSS
+  the way the web deck does.
+- `assets/img/pptx-matrix-bg.jpg` — a static PIL-generated matrix-rain image, standing in for
+  the web deck's live `<canvas>` animation on the timeline slide.
+
+QA tip: [LibreOffice Impress](https://www.libreoffice.org/) can render the `.pptx` headlessly
+for visual verification without needing PowerPoint installed:
+
+```bash
+soffice --headless --convert-to pdf One-Year-of-Engineering-Chaos.pptx
+```
